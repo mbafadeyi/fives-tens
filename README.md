@@ -11,7 +11,7 @@ by **BlackField** ("we", "us", "our").
 
 This policy explains what the Game collects, why, and what parents and guardians
 can do about it. It covers the Android and iOS apps and the payment service they
-use at **https://mbafadeyi.github.io/fives-tens/**. It does not cover the App Store, Google
+use at **https://bajide.pythonanywhere.com**. It does not cover the App Store, Google
 Play, or any site reached from an ad.
 
 We built the Game to need as little information as possible. There are **no
@@ -149,7 +149,7 @@ details. These are used only for security, debugging, and abuse prevention.
 | --- | --- | --- |
 | **Apple (App Store)** | Purchase data | Processing iOS purchases |
 | **Google Play / Google AdMob** | Android purchase data; child-directed ad requests | Processing Android purchases; serving ads |
-| **Our hosting provider ([HOSTING PROVIDER])** | Our database and server logs | Running the payment service |
+| **Our hosting provider (PythonAnywhere)** | Our database and server logs | Running the payment service |
 | **Authorities** | Only what is legally required | Valid legal process |
 
 We do **not** sell personal information. We do not share it with data brokers,
@@ -219,7 +219,7 @@ information, and we do not share it for cross-context behavioural advertising.
 
 **How to ask:** in the Game, open *About & privacy* (tap the title) and choose
 **Request deletion of my data** — this opens an email pre-filled with the device
-ID. You can also email **[PRIVACY CONTACT EMAIL]** directly and tell us it
+ID. You can also email **info@mbafadeyi.com** directly and tell us it
 concerns a child.
 
 Because there are no accounts, we locate your records using the **store order ID**
@@ -250,9 +250,8 @@ until that is acknowledged.
 
 Parents, guardians, and anyone with a question can contact us:
 
-**[DEVELOPER / STUDIO NAME]**
-[POSTAL ADDRESS, optional]
-Email: **[PRIVACY CONTACT EMAIL]**
+**BlackField**
+Email: **info@mbafadeyi.com**
 
 ---
 
