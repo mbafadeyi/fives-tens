@@ -11,7 +11,7 @@ by **BlackField** ("we", "us", "our").
 
 This policy explains what the Game collects, why, and what parents and guardians
 can do about it. It covers the Android and iOS apps and the payment service they
-use at **https://bajide.pythonanywhere.com**. It does not cover the App Store, Google
+use at **https://mbafadeyi.github.io/fives-tens/**. It does not cover the App Store, Google
 Play, or any site reached from an ad.
 
 We built the Game to need as little information as possible. There are **no
