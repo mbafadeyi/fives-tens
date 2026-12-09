@@ -2,9 +2,9 @@
 
 # Privacy Policy — Fives & Tens
 
-**Last updated:** [DATE]
+**Last updated:** 9 December 2026
 
-**Effective:** [DATE]
+**Effective:** 9 December 2026
 
 Fives & Tens is a puzzle game **made for children and families**. It is published
 by **[DEVELOPER / STUDIO NAME]** ("we", "us", "our").
