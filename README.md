@@ -238,12 +238,6 @@ If we change how the Game handles data, we will update this page and the "Last
 updated" date, and note material changes in the store listing. Continuing to use
 the Game after a change means the updated policy applies.
 
-**Changes that must ship together.** Turning on personalised advertising or
-adding analytics would invalidate sections 3, 5 and 10 of this policy. Those
-changes must land in the same release as an updated policy and updated store
-privacy declarations; the app's build refuses to produce a production build
-until that is acknowledged.
-
 ---
 
 ## 16. Contact
