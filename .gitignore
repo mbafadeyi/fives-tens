@@ -1,0 +1,21 @@
+# Jekyll / GitHub Pages build output — generated, never commit it
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Ruby tooling, if you ever build the site locally (bundle exec jekyll serve)
+vendor/
+.bundle/
+.bundle/config
+
+# macOS and editors
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local-only notes and scratch copies
+*.local
