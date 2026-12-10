@@ -2,9 +2,9 @@
 
 # Privacy Policy — Fives & Tens
 
-**Last updated:** 9 December 2026
+**Last updated:** 10 December 2026
 
-**Effective:** 9 December 2026
+**Effective:** 10 December 2026
 
 Fives & Tens is a puzzle game **made for children and families**. It is published
 by **BlackField** ("we", "us", "our").
@@ -26,7 +26,7 @@ accounts, no sign-up, no chat, and no user profiles**.
 | Score, level, sound setting | To remember the child's game | The device only |
 | A random device ID and PRO status | So a purchase stays unlocked on that device | Our server |
 | The store purchase receipt | To confirm a subscription with Apple or Google | Our server (stored only as a hash) |
-| Ad requests | To show ads in the free version | Sent to Google AdMob, flagged as child-directed |
+| Ad requests | To show ads in the free version | Sent to Google AdMob |
 | IP address and basic request logs | Security and abuse prevention | Our server |
 
 **We never ask for a child's name, email address, phone number, photo, voice,
@@ -36,9 +36,9 @@ contacts, or location.** Nothing is required to play.
 
 ## 2. Who the Game is for
 
-The Game is directed to **children under 13** and their families, and is intended
-to be listed in Google Play's Families programme. That is why advertising is
-limited to **non-personalised, G-rated ads** and why we collect almost nothing.
+The Game is made for **children and families**, and is intended to be listed in
+Google Play's Families programme. We collect almost nothing: there is no account
+and no player profile.
 
 If you are a parent or guardian and you do not agree with this policy, please
 remove the Game from the device.
@@ -81,16 +81,13 @@ Authentication → Require authentication for purchases).
 
 ## 5. Advertising
 
-The free version shows ads supplied by **Google AdMob**. The Game is configured
-for a child audience:
+The free version shows ads supplied by **Google AdMob**.
 
-- every ad request is marked **child-directed** using Google's COPPA
-  "tag for child-directed treatment" and "tag for under age of consent" signals;
-- the maximum ad content rating is **G** (suitable for all audiences);
-- ads are **non-personalised**: they are not selected from a profile or
-  browsing history, there is no remarketing, and no interest-based targeting;
-- no advertising profile of the child is built by us, and we do not receive
-  personal information about your child from Google.
+- ad content, and whether an ad is personalised, is decided by Google and
+  depends on your region, your consent choices, and your device settings;
+- both **personalised** and **non-personalised** ads may be shown;
+- we do not build advertising profiles ourselves, and we do not receive personal
+  information about you from Google.
 
 Google may still process limited technical data to deliver an ad, cap how often
 it is shown, measure it, and prevent fraud. See Google's policy at
@@ -148,7 +145,7 @@ details. These are used only for security, debugging, and abuse prevention.
 | Recipient | What they receive | Why |
 | --- | --- | --- |
 | **Apple (App Store)** | Purchase data | Processing iOS purchases |
-| **Google Play / Google AdMob** | Android purchase data; child-directed ad requests | Processing Android purchases; serving ads |
+| **Google Play / Google AdMob** | Android purchase data; ad request data | Processing Android purchases; serving ads |
 | **Our hosting provider (PythonAnywhere)** | Our database and server logs | Running the payment service |
 | **Authorities** | Only what is legally required | Valid legal process |
 
@@ -164,10 +161,10 @@ social networks, or advertising networks other than Google as described above.
 | Running the Game and saving progress | Local game data | Contract |
 | Verifying a parent's purchase and unlocking PRO | Purchase data | Contract |
 | Keeping the service secure | Logs | Legitimate interests |
-| Showing ads | Ad request data | **Consent** (parental consent where required by law) |
+| Showing ads | Ad request data | **Consent** (where required by law) |
 | Tax and accounting | Purchase records | Legal obligation |
 
-We do not use children's data for marketing, profiling, or automated decisions.
+We do not sell your data, and we do not make automated decisions about you.
 
 ---
 
@@ -262,4 +259,4 @@ Email: **info@mbafadeyi.com**
 | Platform, environment (sandbox/production) | Purchase | Our server | Support and debugging | 24 months |
 | PRO entitlement and signed token | Our server | Device | Unlock PRO offline | Until expiry or removal |
 | IP address, user agent, path, timestamp | Network request | Hosting provider logs | Security and abuse prevention | Up to 90 days |
-| Ad request data (child-directed, non-personalised) | Device / AdMob SDK | Google | Serving and measuring ads | Per Google's policy |
+| Ad request data (personalised or not, per your consent) | Device / AdMob SDK | Google | Serving and measuring ads | Per Google's policy |
