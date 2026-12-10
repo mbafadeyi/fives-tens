@@ -36,9 +36,8 @@ contacts, or location.** Nothing is required to play.
 
 ## 2. Who the Game is for
 
-The Game is made for **children and families**, and is intended to be listed in
-Google Play's Families programme. We collect almost nothing: there is no account
-and no player profile.
+The Game is made for **children and families**. We collect almost nothing: there
+is no account and no player profile.
 
 If you are a parent or guardian and you do not agree with this policy, please
 remove the Game from the device.
